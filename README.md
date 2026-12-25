@@ -16,4 +16,3 @@ I’m Theng Kimhai. I study Computer Science at CADT and I’m in the Department
 ## Contact
 LinkedIn: https://www.linkedin.com/in/theng-kimhai-986982347
 
-Email: kimhaitheng@gmail.com
